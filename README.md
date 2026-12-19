@@ -1,3 +1,17 @@
+## Live Demo
+
+- **Frontend (Vercel):** https://bugtrack-smoky.vercel.app
+- **Backend API (Render):** https://bugtrack-api-5vyf.onrender.com
+- **Backend Health Check:** https://bugtrack-api-5vyf.onrender.com/api/health
+- **Database:** MongoDB Atlas (cloud-hosted database)
+
+## Technology Stack
+
+- **Frontend:** React.js, Vite, Axios
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas, Mongoose
+- **Deployment:** Vercel (Frontend), Render (Backend)
+  
 # BugTrack - Software Bug and Issue Management System
 
 BugTrack is a MERN-stack dashboard for reporting, viewing, searching, editing, updating, and deleting software bugs.
