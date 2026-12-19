@@ -213,7 +213,8 @@ npm test
 
 ## Screenshots
 
-Add screenshots of the dashboard, bug details dialog, create/edit form, and mobile layout here.
+1-Dashboard
+2-Report and edit bug
 
 ## AI-Assisted Development
 
