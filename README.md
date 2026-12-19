@@ -227,9 +227,25 @@ npm test
 
 ## Screenshots
 
-1-Dashboard
-2-Report and edit bug
+![BugTrack Dashboard](docs/screenshots/dashboard.png)
 
-## AI-Assisted Development
+![Bug Reporting and Editing](docs/screenshots/report%20and%20edit%20bug.png)
 
-AI assistance was used to inspect the existing MERN project, implement the bug details and profile dropdown, improve combined filtering and notifications, add form and delete safeguards, improve backend validation and error handling, create isolated backend tests, and document setup and API usage.
+
+## AI Development Experience – Code0
+
+Code0 was used as an AI-assisted development tool to review and improve selected parts of the existing BugTrack project.
+
+### Tasks performed using Code0
+
+1. **Backend Code Review:** Reviewed the existing Express backend structure and bug controller to understand the current implementation.
+2. **Validation Improvements:** Identified potential issues involving missing request bodies and invalid or repeated query parameters.
+3. **Error Handling:** Helped implement focused validation and error-handling improvements while preserving the existing CRUD operations.
+4. **Backend Testing:** Helped add and improve backend tests covering request validation and malformed JSON handling.
+5. **Testing and Review:** Ran the backend test suite and reviewed the Git diff to check the changes.
+
+### Independent Verification
+
+I reviewed the proposed changes and verified that the existing CRUD handlers were preserved. The reported backend test result was **16 tests passed and 0 failed**.
+
+Code0 was used as an assistance tool; I reviewed its proposed changes rather than accepting every suggestion blindly.
